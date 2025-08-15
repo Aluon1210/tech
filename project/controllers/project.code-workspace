@@ -1,0 +1,18 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../MVC"
+		},
+		{
+			"path": "../../sql"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "html5",
+		"liveServer.settings.port": 5501,
+		"git.ignoreLimitWarning": true
+	}
+}
